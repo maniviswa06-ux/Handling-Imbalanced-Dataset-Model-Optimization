@@ -1,5 +1,9 @@
 # Handling Imbalanced Dataset & Model Optimization
 
+![Python](https://img.shields.io/badge/Python-Technology-3776AB) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Technology-3776AB) ![Jupyter](https://img.shields.io/badge/Jupyter-Technology-3776AB)
+
+**Project topics:** `machine-learning` · `class-imbalance` · `decision-tree` · `scikit-learn` · `python` · `feature-scaling` · `classification` · `breast-cancer` · `model-evaluation` · `jupyter-notebook`
+
 ## 📌 Project Overview
 
 This project explores machine learning classification using the **Breast Cancer Wisconsin (Diagnostic) Dataset**. It focuses on understanding class distribution, applying feature scaling techniques, handling class imbalance using class weights, and evaluating a Decision Tree classifier.
@@ -150,7 +154,7 @@ These results describe the performance of the configured Decision Tree on the se
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/maniviswa06-ux/Handling-Imbalanced-Dataset-Model-Optimization.git
    ```
 
 2. Navigate to the project directory:
@@ -201,3 +205,7 @@ Created as a machine learning project focused on classification, feature scaling
 ## 📄 License
 
 This project is licensed under the MIT License. See the `LICENSE` file for details.
+
+## Intended Use
+
+Educational classification experiment only; not a validated clinical diagnostic tool.
